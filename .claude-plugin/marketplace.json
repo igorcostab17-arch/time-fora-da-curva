@@ -1,0 +1,11 @@
+{
+  "name": "time-fora-da-curva",
+  "owner": { "name": "Igor Storm" },
+  "plugins": [
+    {
+      "name": "sistema-perfeito",
+      "source": "./plugins/sistema-perfeito",
+      "description": "Time Fora da Curva do Plano Éden: SP (CEO), Adão (criativos), Abel (tráfego), Noé (páginas) e Professor."
+    }
+  ]
+}
