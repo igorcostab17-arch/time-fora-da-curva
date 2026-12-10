@@ -23,5 +23,18 @@ Em **Configurações → Recursos** (ou Plugins → Conectores), procurar **Meta
 ## Passo 4 — Pasta de trabalho
 Usar sempre a mesma pasta no computador (ex.: Documentos\Sistema Perfeito) ao abrir a aba Code. Lá ficam criativos, páginas e o `hospedagem.txt` (dados do FTP, se quiser subir no domínio próprio).
 
+## Passo 5 — Hospedagem (só se quiser as páginas no domínio próprio)
+Sem domínio próprio tudo funciona: as páginas ficam no link da Eva. Se o membro tiver hospedagem:
+1. Pegar os dados de FTP no painel da hospedagem (Hostinger: hPanel → Sites → o site → Arquivos → **Contas FTP**): host (IP ou ftp.dominio), usuário, senha, pasta (`public_html`) e o domínio.
+2. Crie na pasta de trabalho o arquivo `hospedagem.txt` com o modelo abaixo e peça para ele **abrir o arquivo e preencher lá** (não no chat — assim a senha não fica na conversa):
+```
+HOST=
+USUARIO=
+SENHA=
+PASTA=public_html
+DOMINIO=
+```
+3. Quando ele disser "preenchi", teste sem mostrar a senha: `curl -s --list-only "ftp://HOST/PASTA/" --user "USUARIO:SENHA"` (lendo os valores do arquivo). Se listar, comemore; se der erro de login, peça para conferir usuário/senha.
+
 Ao final: "Pronto, lendário! Time configurado. Manda: SP, ativa o Time Fora da Curva."
 Se o membro não tem o Plano Éden, explique que o time precisa do Éden e indique o suporte.
