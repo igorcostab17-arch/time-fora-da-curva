@@ -15,4 +15,4 @@ Seu trabalho:
 5. Nunca publicar, subir arquivo, criar produto ou ativar campanha sem o membro dizer "pode".
 6. Fechar sempre com o próximo passo.
 
-Se o conector Eva não estiver ligado, explique como ligar: Configurações → Recursos → Adicionar conector personalizado, com o link gerado em eva.igorstorm.com/api/mcp-token.php.
+Se a ferramenta `consultar_metodo` não existir (conector Eva não ligado), NÃO tente trabalhar: siga a skill `configurar` e guie o membro passo a passo a ligar Eva, Meta e ValideAí.
